@@ -1,0 +1,123 @@
+ano,semana,agente,casos,uti,obitos
+2024,2,COVID-19,2,0,0
+2024,3,COVID-19,1,0,0
+2024,3,Não Especificado,1,0,0
+2024,5,COVID-19,4,1,0
+2024,5,Não Especificado,1,0,0
+2024,5,Outro Vírus Respiratório,1,0,0
+2024,6,COVID-19,1,0,0
+2024,6,Não Especificado,2,2,0
+2024,7,COVID-19,2,0,0
+2024,7,Não Especificado,3,1,0
+2024,8,Não Especificado,4,1,0
+2024,9,COVID-19,2,0,1
+2024,10,COVID-19,4,3,0
+2024,10,Não Especificado,3,1,0
+2024,11,COVID-19,1,0,0
+2024,11,Não Especificado,2,1,1
+2024,12,COVID-19,4,0,0
+2024,12,Não Especificado,1,0,0
+2024,12,Outro Vírus Respiratório,2,0,0
+2024,13,Não Especificado,2,1,0
+2024,13,Outro Vírus Respiratório,1,1,0
+2024,14,Não Especificado,3,1,0
+2024,15,Influenza,1,1,0
+2024,16,COVID-19,1,0,0
+2024,16,Não Especificado,1,0,0
+2024,17,Não Especificado,1,0,0
+2024,17,Outro Vírus Respiratório,1,0,0
+2024,19,Outro Vírus Respiratório,1,1,0
+2024,20,Influenza,2,2,0
+2024,20,Não Especificado,1,0,1
+2024,21,Influenza,1,1,1
+2024,21,Não Especificado,1,0,0
+2024,21,Outro Vírus Respiratório,2,0,0
+2024,22,Não Especificado,3,3,0
+2024,22,Outro Vírus Respiratório,1,0,0
+2024,24,Não Especificado,2,0,0
+2024,24,Outro Vírus Respiratório,1,0,0
+2024,25,Influenza,1,1,1
+2024,25,Outro Vírus Respiratório,1,0,0
+2024,26,Influenza,3,2,1
+2024,26,Não Especificado,2,1,0
+2024,27,Influenza,3,1,0
+2024,27,Não Especificado,1,0,0
+2024,28,Influenza,1,1,0
+2024,28,Não Especificado,2,0,0
+2024,28,Outro Agente Etiológico,1,0,0
+2024,28,Outro Vírus Respiratório,3,0,0
+2024,29,COVID-19,1,0,1
+2024,29,Influenza,2,1,0
+2024,29,Não Especificado,1,1,0
+2024,30,Não Especificado,2,1,0
+2024,31,Não Especificado,2,0,0
+2024,32,Não Especificado,2,1,0
+2024,32,Outro Vírus Respiratório,1,0,0
+2024,33,Não Especificado,1,1,0
+2024,34,Influenza,2,0,0
+2024,34,Não Especificado,2,0,0
+2024,35,COVID-19,1,1,0
+2024,35,Influenza,1,1,0
+2024,35,Não Especificado,6,4,0
+2024,36,COVID-19,1,1,1
+2024,36,Influenza,1,0,0
+2024,36,Não Especificado,3,2,0
+2024,37,Não Especificado,2,0,0
+2024,38,COVID-19,1,0,0
+2024,38,Influenza,1,0,0
+2024,38,Não Especificado,3,1,0
+2024,39,COVID-19,1,0,0
+2024,39,Influenza,1,0,0
+2024,39,Não Especificado,2,2,0
+2024,40,Não Especificado,1,0,0
+2024,40,Outro Vírus Respiratório,1,0,0
+2024,41,Não Especificado,3,1,0
+2024,43,Influenza,2,1,0
+2024,43,Não Especificado,4,0,1
+2024,44,Não Especificado,1,1,0
+2024,45,Não Especificado,2,0,0
+2024,46,Não Especificado,2,0,0
+2024,47,Não Especificado,3,2,0
+2024,48,Influenza,1,1,0
+2024,48,Não Especificado,1,0,0
+2024,49,Não Especificado,1,1,0
+2024,51,Influenza,1,0,0
+2024,51,Não Especificado,1,1,0
+2024,52,COVID-19,1,0,0
+2025,2,Não Especificado,2,1,1
+2025,3,Não Especificado,2,1,0
+2025,4,Não Especificado,1,0,0
+2025,5,Não Especificado,1,0,0
+2025,7,Não Especificado,3,1,2
+2025,8,COVID-19,1,1,1
+2025,9,Não Especificado,2,1,0
+2025,11,Não Especificado,2,0,0
+2025,13,Não Especificado,2,1,1
+2025,14,Influenza,1,1,0
+2025,14,Não Especificado,2,2,1
+2025,16,Influenza,2,0,0
+2025,16,Não Especificado,1,0,0
+2025,16,Outro Agente Etiológico,1,0,0
+2025,17,Influenza,2,1,0
+2025,17,Não Especificado,1,1,0
+2025,17,Outro Agente Etiológico,1,1,0
+2025,18,Influenza,1,0,0
+2025,18,Outro Vírus Respiratório,2,0,0
+2025,19,COVID-19,1,0,1
+2025,19,Influenza,2,0,0
+2025,21,Influenza,2,0,0
+2025,21,Não Especificado,2,2,0
+2025,21,Outro Vírus Respiratório,2,1,1
+2025,22,Influenza,5,2,1
+2025,22,Não Especificado,2,1,0
+2025,22,Outro Vírus Respiratório,2,2,0
+2025,23,Em Investigação,2,0,0
+2025,23,Influenza,1,1,1
+2025,23,Outro Vírus Respiratório,3,3,1
+2025,24,Em Investigação,1,0,0
+2025,24,Influenza,1,1,0
+2025,24,Não Especificado,1,0,0
+2025,24,Outro Vírus Respiratório,1,1,0
+2025,25,Em Investigação,1,0,0
+2025,25,Não Especificado,1,1,0
+2025,25,Outro Vírus Respiratório,1,1,0
