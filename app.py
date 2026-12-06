@@ -113,9 +113,8 @@ with aba2:
 # ================= ABA 3: METODOLOGIA =================
 with aba3:
     st.markdown("""
-    ### Notas Metodológicas e Transparência
-    * **Arboviroses:** Extraídas semanalmente via API pública do sistema **InfoDengue** (Fiocruz / FGV), alimentado pelas notificações do SINAN. Os *casos estimados* utilizam modelagem estatística (*nowcasting*) para corrigir o atraso natural entre a data dos primeiros sintomas e a digitação da ficha.
-    * **SRAG:** Extraídos da base aberta **OpenDataSUS** (SIVEP-Gripe / Ministério da Saúde), filtrando exclusivamente residentes do município de Rio Claro (`354390`).
-    * **Privacidade (LGPD):** Este painel exibe exclusivamente dados estatísticos agregados por Semana Epidemiológica, sem qualquer dado pessoal ou identificável.
-    * **Atualização:** Automatizada toda terça-feira.
-    """)
+### Notas Metodológicas e Transparência
+- **Arboviroses:** Extraídas semanalmente da base aberta **SINAN / OpenDataSUS (Ministério da Saúde)**, filtrando notificações de residentes de Rio Claro (`354390`). Os *casos prováveis* correspondem às notificações válidas excluindo os casos descartados (`CLASSI_FIN == 5`).
+- **SRAG:** Extraídos da base aberta **OpenDataSUS** (SIVEP-Gripe / Ministério da Saúde), filtrando exclusivamente residentes do município de Rio Claro (`354390`).
+- **Privacidade (LGPD):** Este painel exibe exclusivamente dados estatísticos agregados por Semana Epidemiológica, sem qualquer dado pessoal ou identificável.
+- **Atualização:** Automatizada toda terça-feira.
