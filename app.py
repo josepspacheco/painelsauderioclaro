@@ -118,3 +118,4 @@ with aba3:
 - **SRAG:** Extraídos da base aberta **OpenDataSUS** (SIVEP-Gripe / Ministério da Saúde), filtrando exclusivamente residentes do município de Rio Claro (`354390`).
 - **Privacidade (LGPD):** Este painel exibe exclusivamente dados estatísticos agregados por Semana Epidemiológica, sem qualquer dado pessoal ou identificável.
 - **Atualização:** Automatizada toda terça-feira.
+ """)
