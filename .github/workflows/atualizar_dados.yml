@@ -1,0 +1,35 @@
+name: Atualização Epidemiológica Semanal
+
+on:
+  schedule:
+    # Roda toda terça-feira às 12:00 UTC (09:00 BRT)
+    - cron: '0 12 * * 2'
+  workflow_dispatch: # Permite rodar manualmente com 1 clique
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências
+        run: pip install pandas requests
+
+      - name: Executar coletor de dados
+        run: python coletor.py
+
+      - name: Salvar dados atualizados no GitHub
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "Atualizador Epidemiológico"
+          git add dados/*.csv
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualização semanal automática" && git push)
