@@ -58,9 +58,8 @@ with aba1:
             c1, c2, c3, c4 = st.columns(4)
             c1.metric("Última Semana (SE)", f"SE {int(ultima_se['semana']):02d}/{ano_selecionado}")
             c2.metric("Nível de Alerta (Fiocruz)", texto_alerta)
-            c3.metric("Casos na Última SE", f"{int(ultima_se['casos'])}", f"Est.: {int(ultima_se['casos_est'])}")
+            c3.metric("Casos na Última SE", f"{int(ultima_se['casos'])}", f"Prováveis: {int(ultima_se['casos_est'])}")
             c4.metric(f"Acumulado Notificado ({ano_selecionado})", f"{int(df_f['casos'].sum()):,}".replace(",", "."))
-
             st.divider()
 
             # Gráfico de Curva Epidêmica
@@ -76,7 +75,7 @@ with aba1:
                 x=df_f["semana"],
                 y=df_f["casos_est"],
                 mode="lines+markers",
-                name="Casos Estimados (Nowcasting)",
+                name="Casos Prováveis (Não Descartados)",
                 line=dict(color="#d62728", width=2),
             )
             fig.update_layout(xaxis=dict(dtick=2), hovermode="x unified")
